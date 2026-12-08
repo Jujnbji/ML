@@ -1,0 +1,27 @@
+source,symbol,first,last,rows,columns
+perp,BTCUSDT,2020-01-01,2026-10-31,59904,"open, high, low, close, volume, quote_volume"
+perp,ETHUSDT,2020-01-01,2026-10-31,59904,"open, high, low, close, volume, quote_volume"
+perp,SOLUSDT,2020-09-14,2026-10-31,53609,"open, high, low, close, volume, quote_volume"
+perp,XRPUSDT,2020-01-06,2026-10-31,59656,"open, high, low, close, volume, quote_volume"
+perp,ADAUSDT,2020-01-31,2026-10-31,59176,"open, high, low, close, volume, quote_volume"
+perp,AVAXUSDT,2020-09-23,2026-10-31,53513,"open, high, low, close, volume, quote_volume"
+perp,DOTUSDT,2020-08-22,2026-10-31,54281,"open, high, low, close, volume, quote_volume"
+perp,LINKUSDT,2020-01-17,2026-10-31,59512,"open, high, low, close, volume, quote_volume"
+funding,BTCUSDT,2019-09-10,2026-11-01,7827,funding_rate
+funding,ETHUSDT,2019-11-27,2026-11-01,7593,funding_rate
+funding,SOLUSDT,2020-09-13,2026-11-01,6794,funding_rate
+funding,XRPUSDT,2020-01-06,2026-11-01,7473,funding_rate
+funding,ADAUSDT,2020-01-19,2026-11-01,7433,funding_rate
+funding,AVAXUSDT,2020-09-22,2026-11-01,6692,funding_rate
+funding,DOTUSDT,2020-08-20,2026-11-01,6792,funding_rate
+funding,LINKUSDT,2020-01-17,2026-11-01,7440,funding_rate
+metrics,BTCUSDT,2020-09-01,2026-10-31,647942,"sum_open_interest, sum_open_interest_value, count_toptrader_long_short_ratio, sum_toptrader_long_short_ratio, count_long_short_ratio, sum_taker_long_short_vol_ratio"
+metrics,ETHUSDT,2021-12-01,2026-10-31,517108,"sum_open_interest, sum_open_interest_value, count_toptrader_long_short_ratio, sum_toptrader_long_short_ratio, count_long_short_ratio, sum_taker_long_short_vol_ratio"
+metrics,SOLUSDT,2021-12-01,2026-10-31,517091,"sum_open_interest, sum_open_interest_value, count_toptrader_long_short_ratio, sum_toptrader_long_short_ratio, count_long_short_ratio, sum_taker_long_short_vol_ratio"
+metrics,XRPUSDT,2021-12-01,2026-10-31,517107,"sum_open_interest, sum_open_interest_value, count_toptrader_long_short_ratio, sum_toptrader_long_short_ratio, count_long_short_ratio, sum_taker_long_short_vol_ratio"
+metrics,ADAUSDT,2021-12-01,2026-10-31,517108,"sum_open_interest, sum_open_interest_value, count_toptrader_long_short_ratio, sum_toptrader_long_short_ratio, count_long_short_ratio, sum_taker_long_short_vol_ratio"
+metrics,AVAXUSDT,2021-12-01,2026-10-31,517049,"sum_open_interest, sum_open_interest_value, count_toptrader_long_short_ratio, sum_toptrader_long_short_ratio, count_long_short_ratio, sum_taker_long_short_vol_ratio"
+metrics,DOTUSDT,2021-12-01,2026-10-31,517108,"sum_open_interest, sum_open_interest_value, count_toptrader_long_short_ratio, sum_toptrader_long_short_ratio, count_long_short_ratio, sum_taker_long_short_vol_ratio"
+metrics,LINKUSDT,2021-12-01,2026-10-31,517108,"sum_open_interest, sum_open_interest_value, count_toptrader_long_short_ratio, sum_toptrader_long_short_ratio, count_long_short_ratio, sum_taker_long_short_vol_ratio"
+dvol,BTC,2021-03-24,2026-11-01,49153,"open, high, low, close"
+dvol,ETH,2021-03-24,2026-11-01,49153,"open, high, low, close"

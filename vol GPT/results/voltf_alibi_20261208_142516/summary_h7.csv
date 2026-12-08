@@ -1,0 +1,3 @@
+model,QLIKE,vs HAR-X,typical vol error,bias,blocks better
+HAR-X,0.3833,reference,27%,-6%,-
+VolTransformer,0.3999,"+4.3% [+0.9, +9.4]",28%,-4%,0/8
